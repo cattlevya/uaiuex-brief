@@ -11,7 +11,7 @@ A methodology-first skill for crafting visual assets that read as deliberate hum
 ## Core Philosophy
 
 - **Process over fixed templates.** Never lock onto a single wireframe, dimension, or decorative trick. Derive structure, scale, and visual devices directly from the subject, audience, and medium.
-- **No forced device mockups.** Do not insert phone frames, laptop mockups, or tilted UI cards unless showing an actual screen genuinely helps the viewer understand the product. Posters, Instagram posts, data cards, editorial graphics, and topic slide decks often work far better with typography, photography, diagrams, or real charts.
+- **No forced or static device mockups.** Do not insert phone frames, laptop mockups, or tilted UI cards unless showing an actual screen genuinely helps the viewer understand the product. Posters, Instagram posts, data cards, editorial graphics, and topic slide decks often work far better with typography, photography, diagrams, or real charts. Even when displaying an app, adapt the hardware or window framing dynamically to the app's real form factor and canvas rather than defaulting to one static mockup style.
 - **Avoid both extremes.** Stripping away visual noise is only half the work. A flat, lifeless white box fails just as badly as a neon gradient glow. Pair strict restraint with a clear focal point, intentional rhythm, and recognizable character.
 
 ---
@@ -46,8 +46,9 @@ Determine whether the asset belongs to an existing product/brand or is a standal
 Inspect actual project artifacts before proposing a single visual element:
 
 1. **Design Tokens & Theme:** Read stylesheet tokens (`globals.css`, `tailwind.config.*`, theme files, `DESIGN.md`, or existing brand files) to extract exact canvas grounds, ink tones, surface colors, radii, and font families.
-2. **Real Product Evidence:** Capture or inspect real screenshots, vector logos, architecture, and verified metrics from code, docs, or running builds.
-3. **Domain Personality:** Note the functional tone (for example, field operations console, developer tool, editorial publication, academic report) so the visual matches how the real product behaves.
+2. **Platform & Form Factor Detection:** Check whether the app is desktop-focused (web dashboard, SaaS, Electron, macOS/Windows), mobile-first (iOS, Android, Flutter, mobile PWA), cross-platform, or non-UI (CLI, API, library, ML pipeline) by inspecting `package.json`, layout breakpoints, navigation shells (sidebar vs bottom tab bar), or native build targets before deciding on visual props or framing.
+3. **Real Product Evidence:** Capture or inspect real screenshots, vector logos, architecture, and verified metrics from code, docs, or running builds.
+4. **Domain Personality:** Note the functional tone (for example, field operations console, developer tool, editorial publication, academic report) so the visual matches how the real product behaves.
 
 ### Path B: Standalone Visual (Instagram Post, Carousel, Poster, Flyer, Topic Deck)
 
@@ -77,7 +78,7 @@ State your design direction explicitly before creating nodes or markup:
 - **Palette Budget:** Limit active colors to **1 canvas ground + 1 surface + 1 primary ink + 1 signature accent** (plus up to 1 or 2 high-contrast semantic tones strictly for data comparison or status states).
 - **Accent Discipline:** Reserve the signature accent for focal moments only: a highlighted headline phrase, a winning metric, an active marker, or one primary action. When the accent appears everywhere, hierarchy disappears.
 - **WCAG Contrast Pre-Check:** Verify ink-to-background contrast mathematically before layout (`>= 4.5:1` for body and captions; `>= 3.0:1` for large display headlines and key graphical markers). Never place bright lime, yellow, or pastel text directly on a light ground; either place dark ink inside an accent highlight block or darken the semantic tone until contrast passes.
-- **Content-Driven Composition:** Choose structure to serve the message, never to fill a generic checklist. Keep 25% to 35% intentional whitespace so key elements can breathe. Across multi-slide decks or carousels, vary compositions slide by slide to match each slide's role.
+- **Content-Driven Composition:** Choose structure to serve the message, never to fill a generic checklist. Keep 25% to 35% intentional whitespace so key elements can breathe. Across multi-slide decks or carousels, vary compositions slide by slide to match each slide's role. When framing software UI, match the prop or ornament dynamically to the primary platform (for instance, a MacBook silhouette, minimalist desktop browser chrome, or cropped edge-bleed workspace for desktop apps; a phone frame or floating mobile card for mobile apps; or clean terminal/data visuals for CLI and backend tools) instead of forcing a single static template.
 
 See [composition-and-assets.md](./references/composition-and-assets.md) for format-specific patterns, typography math, and asset preparation rules.
 

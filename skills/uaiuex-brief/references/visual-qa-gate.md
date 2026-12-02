@@ -26,7 +26,7 @@ Never mark a visual deliverable done from code or node trees alone. Render/expor
 
 - [ ] **Intentional whitespace:** Roughly 25% to 35% of the frame reads as calm open ground, with zero crowded corners.
 - [ ] **Non-repetitive multi-frame flow:** Consecutive slides or carousel cards vary structure genuinely instead of repeating one copy-pasted card layout.
-- [ ] **No forced device frames:** Any phone/laptop/UI mockup shown exists to prove real interface behavior; otherwise the layout relies on medium-appropriate imagery, typography, charts, or diagrams.
+- [ ] **Platform-appropriate, non-forced framing:** Device or window ornaments (MacBook/browser frame, phone bezel, terminal chrome) appear only when showing real UI serves the message, match the app's actual primary platform, read crisply at target scale, and avoid static template repetition.
 - [ ] **Clean asset framing:** Embedded screenshots, photos, and plots show zero stretching, awkward edge crops, or mismatched background boxes.
 
 ## 5. Copy and Factual Honesty

@@ -15,6 +15,17 @@ Select the composition archetype from the communication job, not from habit:
 | **App / Product Launch Graphic** | Show real product screens or cropped high-clarity UI modules when demonstrating interface workflows, paired with concrete capability callouts grounded in real features. | Yes, when the UI itself is the proof. Keep screens readable at target scale. |
 | **Academic / Data Poster & Card** | Lead with the finding or comparison chart as the hero graphic. Pair the chart with tight takeaway numbers and source attribution rather than walls of paragraphs. | Usually no. Let real plotted evidence carry visual authority. |
 
+### Platform-Adaptive Framing (For Software and App Visuals)
+
+When designing a visual for an existing application or tool, never pick hardware ornaments blindly. Inspect the codebase and running UI first, then adapt dynamically:
+
+- **Inspect Primary Form Factor First:** Check `package.json`, responsive breakpoints, navigation shell (desktop sidebar/topbar vs mobile bottom tab bar), and build targets (web SaaS, Electron/macOS/Windows desktop, iOS/Android/Flutter mobile, or CLI/API/ML service).
+- **Desktop-Focused App:** Use a clean MacBook/laptop ornament, minimalist desktop browser window chrome, edge-bleeding widescreen stage, or sharp cropped desktop workspace modules. Avoid shrinking a dense multi-column desktop dashboard into a tiny frame where labels turn illegible.
+- **Mobile-Focused App:** Use a crisp phone frame, angled multi-screen stack, or floating cropped mobile cards that align with the canvas rhythm.
+- **Cross-Platform App:** Feature the primary hero platform clearly; add a secondary companion screen (for example, laptop + phone) only when multi-device workflow is central to the message.
+- **CLI, API, Library, or ML Tool:** Skip phone and laptop hardware frames completely. Lead with sharp terminal captures, architecture diagrams, or palette-matched evaluation plots.
+- **Dynamic, Never Static:** Vary crop ratio, angle, partial bleed, borderless window chrome, or exploded UI callouts to serve the canvas dimensions rather than repeating one rigid mockup box.
+
 ## 2. Layout Rhythm and Whitespace Rules
 
 - **Budget Zones Before Placing Elements:** Split the canvas into named vertical or horizontal zones (for example: Masthead Zone, Focal Stage, Proof/Context Zone, Footer Anchor) and sum heights/widths so no zone steals breathing room from another.
